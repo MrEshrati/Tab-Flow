@@ -83,7 +83,3 @@ The data structures are implemented from scratch in `main.py`. Python lists are 
 | `TabFlow` | Process commands and coordinate the expression tree, heap, and tab store. |
 
 Heap insertion, indexed deletion, and score adjustment take `O(log n)` for the heap operation itself. An idle-time update evaluates all active tabs before committing their new scores, then rebuilds the heap in `O(n)` time. Tab lookup uses the linked store, and suspension temporarily removes blocked tabs until an eligible minimum is found.
-
-## Validation
-
-The implementation was checked against both assignment sample sessions, including exact output formatting, and tested with randomized tab operations to verify heap ordering, heap indices, parent-child dependencies, and session state consistency.
